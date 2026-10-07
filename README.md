@@ -15,7 +15,6 @@ The AI Visibility Lifecycle Framework Community Group is a collaborative forum f
 
 - `CHARTER.md` — Community Group charter
 - `CONTRIBUTING.md` — How to contribute
-- `LICENSE` — W3C Software and Document Notice and License
 
 ## Contributing
 
@@ -23,4 +22,4 @@ See CONTRIBUTING.md. All contributors must sign the [W3C Community Contributor L
 
 ## License
 
-This repository is published under the [W3C Software and Document Notice and License](https://www.w3.org/copyright/software-license/).
+Contributions to this repository are made under the [W3C Community Contributor License Agreement (CLA)](https://www.w3.org/community/about/process/cla/).
